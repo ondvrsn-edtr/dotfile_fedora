@@ -1,0 +1,7 @@
+clear lock
+clear control
+clear mod4
+
+keycode 66 = Super_L NoSymbol Super_L
+keycode 133 = Control_L NoSymbol Control_L
+keycode 37 = Super_L NoSym

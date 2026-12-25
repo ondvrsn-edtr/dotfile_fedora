@@ -1,6 +1,0 @@
-{"timestamp":1412436,"category":"history","name":"sidebar_toggle","extra":{"glean_timestamp":"1798211302615","version":"new","opened":"true"}}
-{"timestamp":1415632,"category":"history","name":"sidebar_toggle","extra":{"glean_timestamp":"1798211305811","opened":"false","version":"new"}}
-{"timestamp":1511159,"category":"tab","name":"interaction","extra":{"action":"activate","glean_timestamp":"1798211401338","layout":"horizontal","tab_count":"1","source":"tab_strip"}}
-{"timestamp":1511181,"category":"pwmgr","name":"storage_operation_time","extra":{"glean_timestamp":"1798211401360","backend":"rust","duration_ms":"20","operation":"count"}}
-{"timestamp":1511187,"category":"pwmgr","name":"storage_operation_time","extra":{"glean_timestamp":"1798211401366","backend":"rust","operation":"count","duration_ms":"16"}}
-{"timestamp":1511247,"category":"pwmgr","name":"storage_operation_time","extra":{"operation":"count","backend":"rust","duration_ms":"25","glean_timestamp":"1798211401427"}}
